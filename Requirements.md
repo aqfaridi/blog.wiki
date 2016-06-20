@@ -1,0 +1,3 @@
+- Authentication : Users can register & login
+- Articles : Users can create, update & delete Articles
+- Comments : A user can create, update & delete comments
