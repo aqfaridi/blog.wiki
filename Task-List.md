@@ -13,4 +13,4 @@
 * [x] Approx Reading Time for Article
 * [x] Text Mining Related Articles using Inverse Document Frequency(TF-IDF)
 * [ ] Testing
-* [ ] Deployment
+* [x] Deployment : [Heroku Link](http://alluring-congaree-15859.herokuapp.com/)
